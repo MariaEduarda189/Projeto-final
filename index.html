@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tropicália</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    /* Skip link para navegação por teclado */
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: #000;
+      color: #fff;
+      padding: 8px;
+      z-index: 100;
+    }
+    .skip-link:focus {
+      top: 0;
+    }
+
+    /* Contraste */
+    body.contraste {
+      background-color: #000 !important;
+      color: #fff !important;
+    }
+    body.contraste h1,
+    body.contraste h2,
+    body.contraste h3,
+    body.contraste label {
+      color: #fff !important;
+    }
+    body.contraste input,
+    body.contraste textarea {
+      background-color: #222 !important;
+      color: #fff !important;
+      border: 1px solid #fff !important;
+    }
+    body.contraste a {
+      color: #0ff !important;
+      font-weight: bold;
+    }
+
+    /* Mantém o texto Tropicália legível no contraste */
+    body.contraste #texto-tropicalia {
+      background-color: #fff !important;
+      color: #000 !important;
+      border: 2px solid #000;
+    }
+
+    /* Foco visível */
+    a:focus, button:focus, input:focus, textarea:focus {
+      outline: 3px solid #ff0 !important;
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Link de pular para o conteúdo -->
+  <a href="#inicio" class="skip-link">Pular para o conteúdo</a>
+
+  <header class="p-5" role="banner">
+    <nav class="container d-flex justify-content-between align-items-center" role="navigation" aria-label="Menu principal">
+      <img src="img/logo.png" alt="Logotipo da Tropicália" class="nav-img" loading="lazy">
+      <ul class="nav mt-5">
+        <li class="nav-item"><a class="nav-link" href="#inicio" accesskey="1">Início (Alt+1)</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria" accesskey="2">Galeria (Alt+2)</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato" accesskey="3">Contato (Alt+3)</a></li>
+      </ul>
+
+      <!-- Menu de acessibilidade -->
+      <div id="acessibilidade" class="menu-acessibilidade">
+        <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao"
+                aria-expanded="false" aria-controls="opcoes-acessibilidade">Acessibilidade</button>
+        <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista" hidden>
+          <button id="aumentar-fonte" class="btn btn-primary fw-bold" aria-label="Aumentar o tamanho da fonte" accesskey="+">A+</button>
+          <button id="diminuir-fonte" class="btn btn-primary fw-bold" aria-label="Diminuir o tamanho da fonte" accesskey="-">A-</button>
+          <button id="alterna-contraste" class="btn btn-primary fw-bold" aria-label="Alternar o contraste de cores" accesskey="c">
+            <i class="bi bi-shadows"></i>
+          </button>
+          <button id="ler-texto" class="btn btn-primary fw-bold" aria-label="Ouvir explicação sobre a Tropicália">🔊 Ler texto</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5" role="main">
+    <section id="inicio" class="my-5">
+      <div class="inicio-fundo d-flex justify-content-between align-items-center">
+        <div class="esquerda-conteudo">
+          <h1 class="display-4 text-white fst-italic fw-bold">Boas-vindas a</h1>
+          <img src="img/logo-2.png" alt="Logotipo secundário Tropicália" class="mb-3" width="563" height="278" loading="lazy">
+          <a href="#tropicalia" class="btn btn-primary btn-lg botao-inicio fw-semibold">Quero conhecer!</a>
+        </div>
+        <img src="img/lossy-page1-640px-Os_Mutantes.tif (1).png"
+             alt="Grupo musical Os Mutantes cantando em um microfone, três pessoas em destaque"
+             title="Os Mutantes - CC0 Domínio Público / Acervo Arquivo Nacional"
+             class="img-fluid img-inicio">
+      </div>
+    </section>
+
+    <section id="tropicalia" class="my-5 pt-6 secao-tropicalia" tabindex="0" aria-label="Seção explicativa sobre a Tropicália">
+      <div class="container d-flex align-items-center">
+        <div class="col-4 d-flex justify-content-center">
+          <img src="img/image (1).png" class="rounded-pill" width="273" height="331" loading="lazy"
+               alt="Retrato de artista da Tropicália">
+        </div>
+        <div class="col-5">
+          <h2 id="titulo-tropicalia">O que foi a Tropicália?</h2>
+          <p id="texto-tropicalia" class="p-2">
+            A Tropicália, também conhecida como <strong>Tropicalismo</strong>, foi um movimento cultural brasileiro
+            que surgiu na década de 1960, tendo seu auge entre 1967 e 1968. Esse movimento abrangeu várias expressões
+            artísticas, como a música, o cinema, o teatro e as artes plásticas, e teve como principal característica a
+            <strong>mistura de elementos da cultura brasileira tradicional</strong> com influências estrangeiras,
+            especialmente do rock e da música pop. <em>Fonte: Site Toda a Matéria</em>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" tabindex="0" aria-label="Seção de galeria de imagens">
+      <h2 class="text-center pt-5">Galeria</h2>
+      <div class="container p-3 mt-3 fundo-galeria">
+        <div class="row justify-content-md-center">
+          <div class="col-md-4">
+            <img src="img/lossy-page1-640px-Jorge_Ben_e_o_Trio_Mocotó_no_Teatro_da_Lagoa,_1971.tif.jpg"
+                 class="img-fluid rounded-5" loading="lazy"
+                 alt="Jorge Ben e o Trio Mocotó em apresentação no Teatro da Lagoa, 1971">
+          </div>
+          <div class="col-md-4">
+            <img src="img/lossy-page1-640px-Os_Mutantes_2.tif.jpg"
+                 class="img-fluid rounded-5" loading="lazy"
+                 alt="Os Mutantes em apresentação na década de 1960">
+          </div>
+        </div>
+        <div class="row mt-4 justify-content-md-center">
+          <div class="col-md-4">
+            <img src="img/lossy-page1-640px-Gilberto_Gil_nos_anos_1960.tif.jpg"
+                 class="img-fluid rounded-5" loading="lazy"
+                 alt="Gilberto Gil nos anos 1960">
+          </div>
+          <div class="col-md-4">
+            <img src="img/lossy-page1-640px-Caetano_Veloso_no_III_Festival_da_Música_Popular.tif.jpg"
+                 class="img-fluid rounded-5" loading="lazy"
+                 alt="Caetano Veloso no III Festival da Música Popular">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" aria-labelledby="titulo-contato">
+      <div class="container p-5 d-flex justify-content-center">
+        <div class="col-md-8 col-lg-10 rounded-5 formulario">
+          <h2 class="mb-3" id="titulo-contato">Entre em contato</h2>
+          <form aria-label="Formulário de contato">
+            <div class="form-group mb-3">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo">
+            </div>
+            <div class="form-group mb-3">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" class="form-control rounded-3 mt-1" placeholder="Digite seu email">
+            </div>
+            <div class="form-group mb-3">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4" placeholder="Escreva sua mensagem"></textarea>
+            </div>
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+            </div>
+            <p id="mensagem-sucesso" class="mt-3 text-success fw-bold" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center p-3 fst-italic" role="contentinfo">
+    <p>Acesse nossas redes:</p>
+    <a href="#" aria-label="WhatsApp da Tropicália"><i class="bi bi-whatsapp"></i></a>
+    <a href="#" aria-label="Instagram da Tropicália"><i class="bi bi-instagram"></i></a>
+    <a href="#" aria-label="TikTok da Tropicália"><i class="bi bi-tiktok"></i></a>
+    <p class="mt-3">Desenvolvido por Start by Alura. Projeto fictício sem fins comerciais.</p>
+  </footer>
+
+  <script>
+    // Acessibilidade: fonte
+    document.getElementById("aumentar-fonte").addEventListener("click", () => {
+      document.body.style.fontSize = "larger";
+    });
+    document.getElementById("diminuir-fonte").addEventListener("click", () => {
+      document.body.style.fontSize = "smaller";
+    });
+
+    // Contraste
+    document.getElementById("alterna-contraste").addEventListener("click", () => {
+      document.body.classList.toggle("contraste");
+    });
+
+    // Leitura do texto
+    document.getElementById("ler-texto").addEventListener("click", () => {
+      let texto = document.getElementById("texto-tropicalia").innerText;
+      let fala = new SpeechSynthesisUtterance(texto);
+      fala.lang = "pt-BR";
+      fala.rate = 1;
+      fala.pitch = 1;
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(fala);
+    });
+
+    // Menu acessibilidade toggle
+    const botaoMenu = document.getElementById("botao-acessibilidade");
+    const opcoesMenu = document.getElementById("opcoes-acessibilidade");
+    botaoMenu.addEventListener("click", () => {
+      let expandido = botaoMenu.getAttribute("aria-expanded") === "true";
+      botaoMenu.setAttribute("aria-expanded", !expandido);
+      opcoesMenu.hidden = expandido;
+    });
+
+    // Feedback acessível no formulário
+    document.querySelector("form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("mensagem-sucesso").innerText = "Mensagem enviada com sucesso!";
+    });
+
+    // Atalhos de teclado
+    document.addEventListener("keydown", (e) => {
+      if (e.altKey && e.key === "c") {
+        document.body.classList.toggle("contraste");
+      }
+      if (e.altKey && e.key === "=") {
+        document.body.style.fontSize = "larger";
+      }
+      if (e.altKey && e.key === "-") {
+        document.body.style.fontSize = "smaller";
+      }
+    });
+  </script>
+</body>
+</html>
